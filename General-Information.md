@@ -5,13 +5,13 @@ Project manager
 
 Algorithm expert / RLHF expert
 * Benjamin
-* Paskal
+* Adrian
 
 UI expert
 * Tobi
 
 Documentation and tooling expert
-* Adrian
+* Paskal
 
 
 ## Project language: English
