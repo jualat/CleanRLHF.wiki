@@ -15,3 +15,12 @@
 
 ## Testing
 - to be discussed
+
+```mermaid
+flowchart LR
+    id1([create feature branch])
+    id2([work!])
+    id3([create PR])
+    id4([merge PR])
+    id1 --> id2 --> id3 --> id4
+```
