@@ -1,4 +1,4 @@
-# Roles
+## Roles
 
 Project manager
 * Junis
@@ -14,7 +14,7 @@ Documentation and tooling expert
 * Adrian
 
 
-Project language: English
+## Project language: English
 
 Teamchannel: Discord
 
