@@ -1,16 +1,16 @@
 # Roles
 
-## Project manager
+Project manager
 * Junis
 
-## Algorithm expert / RLHF expert
+Algorithm expert / RLHF expert
 * Benjamin
 * Paskal
 
-## UI expert
+UI expert
 * Tobi
 
-## Documentation and tooling expert
+Documentation and tooling expert
 * Adrian
 
 
