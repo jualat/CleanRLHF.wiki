@@ -17,7 +17,7 @@
 - difficult to implement (unclear how to implement the hf part / make it externaly accessable)
 
 
-## normal pc
+## Normal pc
 + free
 - possible bad performance
 
