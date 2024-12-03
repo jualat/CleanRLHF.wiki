@@ -1,10 +1,9 @@
 # Requirements: 
 
 * We want multible people to be able to label data at the same time (from diferent devices)
-
--> we need a server with a gpu for our rl backend
--> we should use python for the backend as well as the rf part for easier integration
--> a framework like flask would be anb easy integration while fastapi gives us a more flexible 
+* we need a server with a gpu for our rl backend
+* we should use python for the backend as well as the rf part for easier integration
+* a framework like flask would be anb easy integration while fastapi gives us a more flexible 
 
 
 # Where to host the backend?
