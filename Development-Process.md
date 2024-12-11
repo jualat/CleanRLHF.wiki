@@ -5,6 +5,12 @@
 - merging into main with approved PR
 - PRs: Title should be e.g. `#5: Do fancy stuff` for a PR related to issue #5
 
+## Handling poetry.lock
+1. merge main if another PR got merged before your feature branch was created
+2. if the dependencies have changed, execute `poetry lock`
+3. Test you code
+4. commit the new `poetry.lock`
+
 ## Code formatting
 - `pre-commit`
 - `black` for python
